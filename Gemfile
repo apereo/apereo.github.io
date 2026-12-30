@@ -4,7 +4,7 @@ source 'https://rubygems.org'
 # The github-pages gem cannot be installed on Ruby 4 (it needs commonmarker 0.x, which requires Ruby < 4.0),
 # so the gems this site uses are listed here, at the versions of github-pages 233.
 # https://pages.github.com/versions/
-gem 'jekyll', '3.10.0'
+gem 'jekyll', '4.4.1'
 gem 'jekyll-feed', '0.18.0'
 gem 'jekyll-paginate', '1.1.0'
 gem 'jekyll-sitemap', '1.4.0'
