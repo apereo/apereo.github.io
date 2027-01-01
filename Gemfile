@@ -10,7 +10,7 @@ gem 'jekyll-paginate', '1.1.0'
 gem 'jekyll-sitemap', '1.4.0'
 gem 'kramdown', '2.6.1'
 gem 'kramdown-parser-gfm', '1.1.0'
-gem 'liquid', '4.0.4'
+gem 'liquid', '5.14.1'
 gem 'rouge', '3.30.0'
 
 # Used by the gems above, and no longer shipped with Ruby itself.
